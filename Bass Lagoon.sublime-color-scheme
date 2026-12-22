@@ -211,6 +211,10 @@
       "foreground": "hsl(187, 52%, 41%)"
     },
     {
+      "scope": "meta.annotation.cedarschema punctuation.definition.annotation.cedarschema, meta.annotation.cedarschema variable.annotation.cedarschema",
+      "foreground": "hsl(187, 52%, 41%)"
+    },
+    {
       "scope": "constant.other.keyword.clojure, constant.other.keyword.unqualified.edn",
       "foreground": "hsla(338, 80%, 51%, 0.7)"
     },
@@ -571,6 +575,10 @@
     {
       "scope": "meta.template.svelte variable.other.dollar.js",
       "foreground": "hsla(0, 0%, 25%, 0.9)"
+    },
+    {
+      "scope": "meta.template.svelte source.ts.embedded.html support.type.any.js",
+      "foreground": "hsl(328, 58%, 57%)"
     },
     {
       "scope": "entity.name.table.toml",

@@ -211,6 +211,10 @@
       "foreground": "hsla(295, 22%, 34%, 0.8)"
     },
     {
+      "scope": "meta.annotation.cedarschema punctuation.definition.annotation.cedarschema, meta.annotation.cedarschema variable.annotation.cedarschema",
+      "foreground": "hsla(295, 22%, 34%, 0.8)"
+    },
+    {
       "scope": "constant.other.keyword.clojure, constant.other.keyword.unqualified.edn",
       "foreground": "hsla(120, 80%, 35%, 0.8)"
     },
@@ -550,7 +554,7 @@
     },
     {
       "scope": "variable.declaration.sass, variable.other.sass, meta.map.arguments.sass variable.other.sass, meta.function.parameters.sass variable.parameter.sass, source.sass meta.selector.css, source.sass meta.selector.css entity.name.tag.custom.css, variable.other.scss, meta.parameter.identifier.scss variable.parameter.scss, meta.argument.identifier.scss variable.parameter.scss",
-      "foreground": "hsla(187, 52%, 41%, 0.9)"
+      "foreground": "hsla(120, 80%, 30%, 0.8)"
     },
     {
       "scope": "keyword.operator.logical.sql",
@@ -571,6 +575,10 @@
     {
       "scope": "meta.template.svelte variable.other.dollar.js",
       "foreground": "hsla(0, 0%, 25%, 0.9)"
+    },
+    {
+      "scope": "meta.template.svelte source.ts.embedded.html support.type.any.js",
+      "foreground": "hsl(268, 58%, 57%)"
     },
     {
       "scope": "entity.name.table.toml",

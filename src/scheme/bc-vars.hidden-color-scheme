@@ -158,6 +158,8 @@
         /** Cedar */
         "meta-annotation-cedar-fg":    "hsla(var(yellow43), 89%, 81%, 0.9)",
 
+        "meta-annotation-cedarschema-fg":    "hsla(var(yellow43), 89%, 81%, 0.9)",
+
         /** Clojure */
         "constant-other-keyword-clojure-fg":    "hsl(var(green137), 34%, 74%)",
         "storage-modifier-def-clojure-fg":      "hsl(var(magenta334), 96%, 70%)",
@@ -268,6 +270,7 @@
         "meta-annotation-path-rust-fg":         "hsla(var(yellow43), 89%, 81%, 0.9)",
         // "meta-annotation-var-rust-fg":          "hsl(var(white240), 30%, 95%)",
         "meta-block-constant-other-rust-fg":    "hsl(var(brown27), 45%, 54%)",
+        // "meta-fn-variable-other-rust-fg":       "hsla(var(blue213), 100%, 81%, 0.9)",
         "storage-type-rust-fg":                 "hsl(var(brown27), 45%, 54%)",
         "storage-type-source-rust-fg":          "hsl(var(brown27), 45%, 54%)",
         "support-macro-rust-fg":                "hsl(var(brown18), 16%, 56%)",
@@ -287,7 +290,8 @@
 
         /** Svelte */
         // "keyword-ctrl-conditional-svelte-fg":    "hsl(var(white240), 30%, 95%)",
-        "tmpl-var-other-dollar-svelte-fg":    "hsl(var(white240), 30%, 95%)",
+        "tmpl-var-other-dollar-svelte-fg":                "hsl(var(white240), 30%, 95%)",
+        "tmpl-ts-embedded-support-type-any-svelte-fg":    "hsl(var(green137), 34%, 74%)",
 
         /** Toml */
         "entity-name-table-toml-fg":    "hsla(var(blue213), 100%, 81%, 0.9)",

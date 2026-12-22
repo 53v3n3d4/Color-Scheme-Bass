@@ -1,7 +1,13 @@
 # Changelog
 
-## [0.2.0] - 2026
+## [0.1.27] - 2026
 - Replace hex variables -> hue (hsl) variables
+- Add tmpl typescript embedded support type any svelte fg
+- Add meta annotation cedarschema fg
+
+### Bowtruckle 🟢
+- Change variable sass fg, cyan -> green
+
 
 ## [0.1.26] - 2026-06-20
 - Add rule entity name gitignore punctuation separator path fg

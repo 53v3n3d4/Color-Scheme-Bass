@@ -447,9 +447,14 @@
          *
          */
         {
-            // "name": "Meta annotation cedat",
+            // "name": "Meta annotation cedar",
             "scope": "meta.annotation.cedar punctuation.definition.annotation.cedar, meta.annotation.cedar variable.annotation.cedar",
             "foreground": "var(meta-annotation-cedar-fg)"
+        },
+        {
+            // "name": "Meta annotation cedarschema",
+            "scope": "meta.annotation.cedarschema punctuation.definition.annotation.cedarschema, meta.annotation.cedarschema variable.annotation.cedarschema",
+            "foreground": "var(meta-annotation-cedarschema-fg)"
         },
 
         /**
@@ -948,6 +953,13 @@
             "scope": "meta.block.rust constant.other.rust",
             "foreground": "var(meta-block-constant-other-rust-fg)"
         },
+        // Colors too much, wanted only collect and connector
+        // e.g. global, payload, trace_context_response
+        // {
+        //     // "name": "Meta function variable other rust",
+        //     "scope": "meta.function.rust meta.block.rust meta.path.rust variable.other.rust - meta.function.rust meta.block.rust meta.group.rust meta.function.closure.rust meta.group.rust meta.path.rust variable.other.rust - meta.function.rust meta.block.rust meta.group.rust meta.path.rust variable.other.rust - meta.function.rust meta.block.rust meta.block.rust meta.path.rust variable.other.rust",
+        //     "foreground": "var(meta-fn-variable-other-rust-fg)"
+        // },
         {
             // "name": "Storage type rust",
             "scope": "storage.type.rust",
@@ -1037,6 +1049,11 @@
             // "name": "Template variable other dollar svelte",
             "scope": "meta.template.svelte variable.other.dollar.js",
             "foreground": "var(tmpl-var-other-dollar-svelte-fg)"
+        },
+        {
+            // "name": "Template ts embedded support type any svelte",
+            "scope": "meta.template.svelte source.ts.embedded.html support.type.any.js",
+            "foreground": "var(tmpl-ts-embedded-support-type-any-svelte-fg)"
         },
 
         /**
